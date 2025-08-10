@@ -19,7 +19,7 @@ export default function Register() {
       onSubmit={submit}
       className="max-w-md mx-auto bg-white p-6 rounded shadow"
     >
-      <h2 className="text-xl mb-4">Register</h2>
+      <h2 className="text-xl mb-4"> New Register</h2>
       <input
         value={form.name}
         onChange={(e) => setForm({ ...form, name: e.target.value })}
